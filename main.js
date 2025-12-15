@@ -40,25 +40,12 @@ const colorSwitch = new Proxy(colorsState, {
 });
 
 
-    document.getElementById('redBtn').addEventListener('click', () => {
-      colorSwitch.red = true;
-    });
-    
-    document.getElementById('greenBtn').addEventListener('click', () => {
-      colorSwitch.green = true;
-    });
-    
-    document.getElementById('blueBtn').addEventListener('click', () => {
-      colorSwitch.blue = true;
-    });
-
-    document.getElementById('yellowBtn').addEventListener('click', () => {
-      colorSwitch.yellow = true;
-    });
-    
-    document.getElementById('brownBtn').addEventListener('click', () => {
-      colorSwitch.brown = true;
-    });
+document.querySelector('.controls').addEventListener('click', (event) => {
+  if (event.target.tagName === 'BUTTON') {
+    const color = event.target.id.slice(0,-3);
+    colorSwitch[color] = true;
+  }
+});
 
 const discoBtn = document.getElementById('disco')
  
