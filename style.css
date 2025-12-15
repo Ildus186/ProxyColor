@@ -1,0 +1,57 @@
+ #colorDisplay {
+      width: 200px;
+      height: 200px;
+      border: 2px solid #333;
+      margin: 20px auto;
+      transition: background-color 0.3s;
+    }
+    
+    .controls {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    
+    #redBtn { background-color: red; }
+    #greenBtn { background-color: green; }
+    #blueBtn { background-color: blue; }
+    #brownBtn { background-color: brown}
+    #yellowBtn {background-color: yellow; color: black}
+
+
+    #status {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+    h1{
+        text-align: center
+    }
+
+    .discoBox {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+
+    #disco {
+    background: linear-gradient(
+    45deg,
+    red 0%,
+    green 20%,
+    blue 40%,
+    yellow 60%,
+    brown 80%
+  );
+    }
